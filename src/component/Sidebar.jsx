@@ -31,7 +31,7 @@ const Sidebar = ({ isOpen, closeSidebar }) => {
           <span className="me-1 me-md-2">
             <MdDashboardCustomize />
           </span>
-          Dashboard
+         Harry
         </h4>
         <button
           className="btn btn-sm close-style bg-none d-md-none mt-2 ms-3 "
